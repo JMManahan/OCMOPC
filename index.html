@@ -1,324 +1,603 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OCM OPC Business Profile</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/notify/0.4.2/notify.min.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <script src="https://kit.fontawesome.com/YOUR_FONT_AWESOME_KIT.js" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCM Customs Brokerage OPC | Customs clearance in the Philippines</title>
+<meta name="description" content="Licensed customs brokerage in Parañaque City. Air and sea clearance, import/export documentation, AMO-BOC accreditation, breakbulk releasing and special project cargo.">
+<link rel="icon" href="images/ocmlogo.png">
+<link rel="canonical" href="https://ocmcustomsbrokerage.com.ph/">
+<meta name="theme-color" content="#0B2545">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OCM Customs Brokerage OPC">
+<meta property="og:title" content="OCM Customs Brokerage OPC | Customs clearance in the Philippines">
+<meta property="og:description" content="Licensed customs brokerage in Parañaque City: air and sea clearance, import/export documentation, AMO-BOC accreditation, breakbulk and project cargo.">
+<meta property="og:url" content="https://ocmcustomsbrokerage.com.ph/">
+<meta property="og:image" content="https://ocmcustomsbrokerage.com.ph/images/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"OCM Customs Brokerage OPC","url":"https://ocmcustomsbrokerage.com.ph/","logo":"https://ocmcustomsbrokerage.com.ph/images/ocmlogo.png","image":"https://ocmcustomsbrokerage.com.ph/images/aboutus.webp","description":"Licensed customs brokerage offering air and sea customs clearance, import/export documentation, AMO-BOC accreditation, breakbulk releasing and special project cargo.","telephone":"+63284708450","email":"ocmcustomsbrokerage0722@gmail.com","address":{"@type":"PostalAddress","streetAddress":"12-14 2/F Bldg 1, Olivarez Condominium, Juanita De Leon St., Brgy. San Dionisio","addressLocality":"Parañaque City","postalCode":"1700","addressCountry":"PH"},"areaServed":"PH"}</script>
+<script>try{var t=localStorage.getItem('ocm-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+<script defer data-domain="ocmcustomsbrokerage.com.ph" src="https://plausible.io/js/script.js"></script>
+<script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2545; --hdr:rgba(255,255,255,.94); --ink:#0B2545; --sea:#13477A; --mist:#EEF3F7; --paper:#FFFFFF; --stamp:#D2362B; --signal:#F2B705; --line:#D5DEE7; --text:#1B2B3C; --muted:#5A6B7C;
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'Public Sans',system-ui,sans-serif;
+}
+:root[data-theme=dark]{--navy:#071428;--ink:#E6EEF7;--paper:#0F1D30;--mist:#142840;--text:#D3DFEC;--muted:#9FB2C6;--line:#2A4361;--sea:#2F78B8;--hdr:rgba(10,22,38,.94);color-scheme:dark}
+:root[data-theme=dark] .btn-dark:hover{background:#3F8FD4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);color:var(--text);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.02em;color:var(--ink)}
+h2{font-size:clamp(2rem,4.2vw,3.1rem);font-weight:800}
+p.lead{color:var(--muted);max-width:60ch;margin-top:14px}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font:600 1rem var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--signal);color:var(--navy)}
+.btn-primary:hover{background:#ffcb2e}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-dark{background:var(--sea);color:#fff}
+.btn-dark:hover{background:var(--navy)}
+
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:var(--hdr);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.15rem var(--display);color:#fff}
+.brand img{height:40px;width:40px;object-fit:contain;background:#fff;border-radius:10px;padding:3px}
+header.solid .brand{color:var(--ink)}
+.links{display:flex;align-items:center;gap:30px;list-style:none}
+.links a{text-decoration:none;font-weight:500;font-size:.97rem;color:#fff;opacity:.92}
+header.solid .links a{color:var(--text)}
+.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--signal);text-decoration-thickness:2px}
+.links .btn{padding:10px 20px;color:var(--navy)!important;text-decoration:none!important}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:#fff}
+header.solid .burger{color:var(--ink)}
+.burger span{display:block;width:24px;height:2px;background:currentColor;margin:6px auto;transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;padding:150px 0 100px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 14px,transparent 14px 30px);mask-image:linear-gradient(100deg,transparent 30%,#000 100%);-webkit-mask-image:linear-gradient(100deg,transparent 30%,#000 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--signal) 0 40px,var(--navy) 40px 80px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(2.7rem,6.2vw,5rem);font-weight:800}
+.hero p{font-size:1.15rem;color:#C9D6E4;max-width:48ch;margin:22px 0 34px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.badge{display:inline-block;margin-bottom:22px;padding:7px 14px;border:1.5px dashed rgba(255,255,255,.4);border-radius:8px;font-size:.88rem;color:#DCE6F1}
+
+/* tracker */
+.tracker{background:var(--paper);color:var(--text);border-radius:22px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.tracker h2{font-size:1.25rem;font-weight:700;margin-bottom:4px}
+.tracker small{color:var(--muted);font-size:.9rem}
+.steps{list-style:none;margin:22px 0 18px;position:relative}
+.steps::before{content:"";position:absolute;left:19px;top:18px;bottom:18px;width:3px;background:var(--line)}
+.steps .fill{position:absolute;left:19px;top:18px;width:3px;height:0;background:var(--sea);transition:height .5s}
+.steps button{position:relative;display:flex;gap:16px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:9px 0;cursor:pointer;font:600 1rem var(--body);color:var(--muted)}
+.dot{flex:none;width:40px;height:40px;border-radius:50%;background:var(--paper);border:3px solid var(--line);display:grid;place-items:center;font:700 .9rem var(--display);transition:all .3s;z-index:1}
+.steps button.done .dot{background:var(--sea);border-color:var(--sea);color:#fff}
+.steps button.on{color:var(--ink)}
+.steps button.on .dot{background:var(--signal);border-color:var(--signal);color:var(--navy);transform:scale(1.12)}
+.detail{background:var(--mist);border-radius:14px;padding:16px 18px;font-size:.96rem;min-height:92px;border-left:5px solid var(--signal)}
+.detail b{display:block;font-family:var(--display);color:var(--ink);margin-bottom:2px}
+
+/* services */
+.services{background:var(--mist)}
+.svc{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;margin-top:44px;align-items:start}
+.tabs{display:flex;flex-direction:column;gap:10px}
+.tab{text-align:left;padding:18px 20px;border-radius:14px;border:2px solid transparent;background:var(--paper);cursor:pointer;font:600 1.02rem var(--body);color:var(--text);display:flex;justify-content:space-between;gap:12px;align-items:center;transition:all .2s}
+.tab:hover{border-color:var(--line)}
+.tab[aria-selected=true]{background:var(--sea);color:#fff;transform:translateX(8px)}
+.tab::after{content:"+";font:700 1.4rem var(--display);color:var(--signal);transition:transform .25s}
+.tab[aria-selected=true]::after{transform:rotate(45deg)}
+.panel{background:var(--paper);border-radius:22px;overflow:hidden;box-shadow:0 20px 40px -24px rgba(11,37,69,.35)}
+.panel .img{aspect-ratio:16/8;background:linear-gradient(135deg,var(--sea),var(--ink));overflow:hidden}
+.panel .img img{width:100%;height:100%;object-fit:cover}
+.panel .body{padding:28px 30px 32px}
+.panel h3{font-size:1.6rem;font-weight:700}
+.panel p{color:var(--muted);margin:10px 0 18px}
+.panel[hidden]{display:none}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.about .photo{position:relative}
+.about .photo img{border-radius:22px;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--mist)}
+.stamp{position:absolute;right:-18px;bottom:-22px;background:var(--stamp);color:#fff;padding:14px 20px;border-radius:12px;font:700 1rem var(--display);transform:rotate(-4deg);border:3px double rgba(255,255,255,.7);box-shadow:0 12px 24px -10px rgba(210,54,43,.6)}
+.checks{list-style:none;margin-top:26px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--sea) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/70% no-repeat}
+
+/* quote */
+.quote{background:var(--navy);color:#fff;position:relative}
+.quote h2{color:#fff}
+.quote .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.quote p.lead{color:#BFD0E2}
+.quote ul{list-style:none;margin-top:26px;display:grid;gap:10px;color:#DCE6F1}
+form{background:var(--paper);color:var(--text);border-radius:22px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.full{grid-column:1/-1}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem;color:var(--ink)}
+input,select,textarea{font:400 1rem var(--body);padding:13px 14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);color:var(--text);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sea);box-shadow:0 0 0 4px rgba(19,71,122,.15)}
+textarea{min-height:110px;resize:vertical}
+.seg{display:flex;gap:10px}
+.seg label{flex:1;position:relative}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;text-align:center;padding:13px;border:2px solid var(--line);border-radius:12px;cursor:pointer;transition:all .2s}
+.seg input:checked+span{background:var(--sea);border-color:var(--sea);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--signal);outline-offset:2px}
+.note{font-size:.85rem;color:var(--muted);font-weight:400}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;margin-top:44px}
+.person{background:var(--mist);border-radius:18px;padding:22px;transition:transform .25s,background .25s}
+.person:hover{transform:translateY(-4px);background:var(--line)}
+.person.lead-p{grid-column:span 2;background:var(--navy);color:#fff}
+.person.lead-p h3{color:#fff}
+.person.lead-p .role{color:var(--signal)}
+.av{width:54px;height:54px;border-radius:14px;background:var(--sea);color:#fff;display:grid;place-items:center;font:700 1.1rem var(--display);margin-bottom:16px}
+.person.lead-p .av{background:var(--signal);color:var(--navy)}
+.person h3{font-size:1.08rem;font-weight:700}
+.role{font-size:.88rem;color:var(--muted);margin-top:4px}
+.tag{display:inline-block;margin-top:10px;font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:99px;background:rgba(242,183,5,.25);color:#7A5A00}
+.person.lead-p .tag{background:rgba(242,183,5,.2);color:var(--signal)}
+
+/* contact */
+.contact{background:var(--mist)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:40px}
+.card{background:var(--paper);border-radius:18px;padding:26px;text-decoration:none;display:block;transition:transform .25s,box-shadow .25s;border:2px solid transparent}
+a.card:hover{transform:translateY(-4px);border-color:var(--signal);box-shadow:0 18px 30px -20px rgba(11,37,69,.4)}
+.card h3{font-size:1.05rem;margin-bottom:6px}
+.card p{color:var(--muted);word-break:break-word}
+.card .ic{font-size:1.5rem;margin-bottom:10px}
+
+footer{background:var(--navy);color:#9FB3C8;padding:34px 0;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#fff}
+
+.float{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;gap:10px}
+.float a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--stamp);color:#fff;font-size:1.4rem;text-decoration:none;box-shadow:0 12px 24px -8px rgba(210,54,43,.6);transition:transform .2s}
+.float a:hover{transform:scale(1.08)}
+.top{background:var(--sea)!important;opacity:0;pointer-events:none;transition:opacity .3s,transform .2s}
+.top.show{opacity:1;pointer-events:auto}
+
+.toast{position:fixed;inset:0;z-index:80;background:rgba(11,37,69,.7);display:none;place-items:center;padding:20px}
+.toast.show{display:grid}
+.toast div{background:var(--paper);border-radius:22px;padding:34px;max-width:420px;text-align:center}
+.toast h3{font-size:1.5rem;margin-bottom:8px}
+.toast p{color:var(--muted);margin-bottom:20px}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+
+.tools{display:flex;gap:8px}
+.tool{background:none;border:1.5px solid currentColor;color:#fff;border-radius:99px;min-width:40px;height:36px;padding:0 10px;font:600 .85rem var(--body);cursor:pointer}
+header.solid .tool{color:var(--text)}
+.ind{background:var(--mist);padding:64px 0}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips li{background:var(--paper);border:2px solid var(--line);border-radius:99px;padding:10px 20px;font-weight:600;color:var(--ink)}
+.lbl{display:block;font-weight:600;color:var(--ink);margin-bottom:8px;font-size:.92rem}
+.chk{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;margin-top:40px;align-items:start}
+.chk-ctl{display:grid;gap:22px}
+.chk-ctl .check{font-weight:500}
+.chk-out{background:var(--mist);border-radius:22px;padding:28px 30px}
+.chk-out h3{font-size:1.4rem;margin-bottom:8px}
+.items{list-style:none;margin:10px 0 16px}
+.items label{display:flex;gap:12px;align-items:flex-start;font-weight:400;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.items input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--sea)}
+.items b{display:block;color:var(--ink);font-weight:600}
+.items small{display:block;color:var(--muted);font-size:.9rem}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.88rem}
+.check input{width:auto;margin-top:5px}
+.faq{max-width:820px;margin-top:36px}
+details{background:var(--mist);border-radius:14px;margin-bottom:10px}
+summary{cursor:pointer;padding:18px 22px;font:600 1.05rem var(--body);color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:700 1.4rem var(--display);color:var(--sea);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 22px 20px;color:var(--muted);max-width:68ch}
+.gloss{background:var(--mist)}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:36px}
+.gl div{background:var(--paper);border-radius:16px;padding:20px}
+.gl b{font:700 1.2rem var(--display);color:var(--ink);display:block}
+.gl span{font-size:.82rem;color:var(--muted)}
+.gl p{font-size:.95rem;color:var(--muted);margin-top:8px}
+.map iframe{width:100%;height:340px;border:0;border-radius:18px;margin-top:18px}
+.float{flex-direction:column;align-items:flex-end}
+.float .chat{width:auto;height:46px;border-radius:99px;padding:0 18px;font:600 .95rem var(--body)}
+.float .vb{background:#7360F2}
+.float .wa{background:#1FA855}
+footer .wrap>span a{margin-left:14px}
+.ablock{margin-top:30px}
+.ablock h3{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;text-transform:uppercase;margin-bottom:12px}
+.ablock h3::after{content:" «";color:var(--sea)}
+.ablock p{color:var(--muted);margin-bottom:14px;max-width:60ch}
+.ablock strong{color:var(--ink)}
+@media(min-width:901px){.about .photo{position:sticky;top:100px}}
+@media print{header,footer,.float,.hero,section:not(#checklist),.chk-ctl,.cta-row,.toast{display:none!important}
+:root,:root[data-theme=dark]{--paper:#fff;--ink:#000;--text:#000;--muted:#333;--mist:#fff;--line:#999}
+#checklist{padding:0}.chk{display:block}.rv{opacity:1;transform:none}}
+@media(max-width:900px){
+  .chk{grid-template-columns:1fr}
+  .tools{padding:14px 0;color:#fff}
+  .tool{color:#fff!important}
+  .float .chat{height:42px;padding:0 14px;font-size:.88rem}
+  section{padding:70px 0}
+  .hero .wrap,.svc,.about,.quote .grid{grid-template-columns:1fr}
+  .hero{padding:120px 0 80px}
+  .tab[aria-selected=true]{transform:none}
+  .person.lead-p{grid-column:auto}
+  .burger{display:block}
+  .links{position:fixed;inset:72px 0 auto 0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:12px 6%  24px;display:none}
+  .links.open{display:flex}
+  .links a,header.solid .links a{color:#fff;padding:14px 0;display:block;border-bottom:1px solid rgba(255,255,255,.1)}
+  .links .btn{margin-top:14px;text-align:center;justify-content:center;border:0}
+  form{grid-template-columns:1fr}
+  .stamp{right:8px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="header-container">
-            <!-- Logo Section -->
-            <div class="logo">
-                <img src="images/ocmlogo.png" alt="Logo" class="logo-img">
-            </div>
-    
-            <!-- Navigation Section -->
-            <button class="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
 
-            <!-- Toggle Button -->
-          
-            <nav class="nav">
-                <button class="menu-toggle-icons">🔘 Texts</button>
-                <ul>
-                    <li><a href="#services"><i class="fas fa-tools"></i> <span>Services</span></a></li>
-                    <li><a href="#about"><i class="fas fa-info-circle"></i> <span>About</span></a></li>
-                    <li><a href="#quote"><i class="fas fa-file-signature"></i> <span>Quote</span></a></li>
-                    <li><a href="#personnel"><i class="fas fa-users"></i> <span>Team</span></a></li>
-                    <li><a href="#contact"><i class="fas fa-envelope"></i> <span>Contact</span></a></li>
-                </ul>
-            </nav>
-            
-            
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="images/ocmlogo.png" alt="" onerror="this.style.display='none'">OCM Customs Brokerage</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+    <ul class="links" id="links">
+      <li><a href="#services" data-i18n="nav_services">Services</a></li>
+      <li><a href="#about" data-i18n="nav_about">About</a></li>
+      <li><a href="#checklist" data-i18n="nav_docs">Documents</a></li>
+      <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+      <li><a href="#team" data-i18n="nav_team">Team</a></li>
+      <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      <li class="tools"><button class="tool" id="langbtn" type="button" aria-label="Switch language">TL</button><button class="tool" id="themebtn" type="button" aria-label="Toggle dark mode">🌙</button></li>
+      <li><a class="btn btn-primary" href="#quote" data-i18n="req">Request a quote</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge" data-i18n="hero_badge">Licensed customs brokerage · Parañaque City</span>
+      <h1 data-i18n="hero_h">Your cargo, cleared with confidence.</h1>
+      <p data-i18n="hero_p">OCM handles the paperwork, the Bureau of Customs process and the follow-through, so your shipment moves from port to your door without surprises.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#quote" data-i18n="req">Request a quote</a>
+        <a class="btn btn-ghost" href="#services" data-i18n="hero_cta2">See our services</a>
+      </div>
+    </div>
+    <div class="tracker" aria-labelledby="trk">
+      <h2 id="trk">How a clearance moves</h2>
+      <small>Tap a step to see what we do.</small>
+      <ol class="steps" id="steps"><div class="fill" id="fill"></div></ol>
+      <div class="detail" id="detail" aria-live="polite"></div>
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="rv">
+      <h2 data-i18n="svc_h">What we handle for you</h2>
+      <p class="lead" data-i18n="svc_p">Pick a service to see how we can help with your shipment.</p>
+    </div>
+    <div class="svc rv">
+      <div class="tabs" role="tablist" aria-label="Services" id="tabs"></div>
+      <div id="panels"></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="photo rv">
+      <img src="images/aboutus.webp" alt="OCM Customs Brokerage team at work" loading="lazy" onerror="this.style.visibility='hidden'">
+      <div class="stamp">Licensed &amp; SEC registered</div>
+    </div>
+    <div class="rv">
+      <h2 data-i18n="about_h">A broker that finds the way through</h2>
+      <div class="ablock">
+        <h3 data-i18n="about_t0">Our Company</h3>
+        <p><strong>OCM Customs Brokerage, OPC</strong> is a duly licensed customs brokerage approved by the Securities and Exchange Commission to conduct business.</p>
+        <p>Our first priority is always to meet or exceed our customers’ needs and expectations. We take the initiative to ensure that our customers’ logistics plan works out as intended, and we further take initiative to find creative solutions and improvements to all logistical issues.</p>
+      </div>
+      <div class="ablock">
+        <h3 data-i18n="about_t1">Our Aim</h3>
+        <p>Our aim is to provide the best services and become the most preferred clearing, forwarding and transport contractor in order to achieve our set goals.</p>
+        <p>We look forward to having collaborations and international trading through strategic alliances with business partners.</p>
+      </div>
+      <div class="ablock">
+        <h3 data-i18n="about_t2">Our Endeavors</h3>
+        <p>Delivery of your consignments is our priority. We ensure that your shipment is routed to its final destination efficiently and cost effectively, backed by a core team of professionals who are specialists in clearing, forwarding and shipping services.</p>
+        <p>We ensure that your goods reach their destination with utmost care and safety.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ind" id="industries">
+  <div class="wrap">
+    <div class="rv"><h2 data-i18n="ind_h">Industries we serve</h2></div>
+    <ul class="chips rv"><!-- Edit this list to match your real clients -->
+      <li>Food and beverage</li><li>Machinery and equipment</li><li>Electronics</li><li>Garments and textiles</li><li>Construction materials</li><li>Medical and pharmaceutical supplies</li><li>Automotive parts</li><li>Retail and consumer goods</li>
+    </ul>
+  </div>
+</section>
+
+<section id="checklist">
+  <div class="wrap">
+    <div class="rv"><h2 data-i18n="chk_h">What documents do I need?</h2><p class="lead" data-i18n="chk_p">Choose your shipment type to get a general checklist you can print or email to yourself.</p></div>
+    <div class="chk rv">
+      <div class="chk-ctl">
+        <div><span class="lbl" id="l1">Shipment type</span><div class="seg" role="radiogroup" aria-labelledby="l1"><label><input type="radio" name="cd" value="Import" checked><span>Import</span></label><label><input type="radio" name="cd" value="Export"><span>Export</span></label></div></div>
+        <div><span class="lbl" id="l2">Freight</span><div class="seg" role="radiogroup" aria-labelledby="l2"><label><input type="radio" name="cm" value="Sea" checked><span>Sea</span></label><label><input type="radio" name="cm" value="Air"><span>Air</span></label></div></div>
+        <label class="check"><input type="checkbox" id="cperm"><span>My cargo is regulated (food, medicines, chemicals, plants or animals)</span></label>
+      </div>
+      <div class="chk-out" id="chkout" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="wrap grid">
+    <div class="rv">
+      <h2 data-i18n="quote_h">Tell us about your shipment</h2>
+      <p class="lead" data-i18n="quote_p">Share a few details and we will reply with a quotation within 24 hours.</p>
+      <ul>
+        <li>✔ Reply within 24 hours</li>
+        <li>✔ Import and export, air and sea</li>
+        <li>✔ Handled by licensed brokers</li>
+      </ul>
+    </div>
+    <form id="qf" class="rv">
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="subject" value="New quote request from the website">
+      <input type="hidden" name="from_name" value="OCM Website">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <label>Full name<input name="name" required autocomplete="name"></label>
+      <label>Company<input name="company" autocomplete="organization"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+      <div class="full">
+        <label id="dirl">Shipment type</label>
+        <div class="seg" role="group" aria-labelledby="dirl">
+          <label><input type="radio" name="dir" value="Import" checked><span>Import</span></label>
+          <label><input type="radio" name="dir" value="Export"><span>Export</span></label>
         </div>
-        <h1>OCM Customs Brokerage, OPC</h1>
-        <p>Your Trusted Partner in Brokerage Solutions.</p>
-    </header>
-    
-    <main>
-        <button id="scrollToTop" onclick="scrollToTop()">↑</button>
+      </div>
+      <label class="full">Service needed
+        <select name="service" id="svcsel"></select>
+      </label>
+      <label class="full">Shipment details
+        <textarea name="details" placeholder="Cargo type, origin and destination, expected arrival date"></textarea>
+      </label>
+      <label class="full check"><input type="checkbox" name="consent" required><span>I agree that OCM Customs Brokerage may use these details to reply to my request, in line with the Data Privacy Act of 2012 (RA 10173).</span></label>
+      <div class="full"><button class="btn btn-dark" type="submit" style="width:100%;justify-content:center" data-i18n="send">Send request</button>
+      <p class="note" style="margin-top:10px">We reply within 24 hours.</p></div>
+    </form>
+  </div>
+</section>
 
-        <section id="services">
-            <h2>OUR SERVICES</h2>
-            <ul>
-                <li>
-                    <img src="images/airandsea.jpg" alt="Service 1 Image" class="service-image">
-                    <p>Customs Clearance Air and Sea (Import/Export)</p>
-                    <a href="company.html" target="_blank" class="learn-more">Learn More</a>
-                </li>
-                <li>
-                    <img src="images/documents.avif" alt="Service 2 Image" class="service-image">
-                    <p>Import/Export Documentation and Processing </p> 
-                    <a href="company.html" target="_blank" class="learn-more">Learn More</a>
-                </li>
-                <li>
-                    <img src="images/accreditation.webp" alt="Service 3 Image" class="service-image">
-                    <p>Processing of AMO-BOC Accreditation</p>
-                    <a href="company.html" target="_blank" class="learn-more">Learn More</a>
-                </li>
-                <li>
-                    <img src="images/breakbulk.avif" alt="Service 4 Image" class="service-image">
-                    <p>Breakbulk Releasing</p>
-                    <a href="company.html" target="_blank" class="learn-more">Learn More</a>
-                </li>
-                <li>
-                    <img src="images/special.avif" alt="Service 5 Image" class="service-image">
-                    <p>Special Project Cargo</p>
-                    <a href="company.html" target="_blank" class="learn-more">Learn More</a>
-                </li>
-            </ul>
-        
-            <!-- Button at the bottom center -->
-            <div class="services-button-container">
-                <a href="#contact" class="services-button">Get Started</a>
-            </div>
-        </section>               
+<section id="faq">
+  <div class="wrap">
+    <div class="rv"><h2 data-i18n="faq_h">Frequently asked questions</h2></div>
+    <div class="faq rv"><!-- Please review these answers so they match how OCM works -->
+      <details><summary>How long does customs clearance take?</summary><p>It depends on how complete your documents are, how the Bureau of Customs assesses the shipment, and whether it is selected for examination. Complete, correct documents make the biggest difference, so we check them before filing. Send us your shipment details and we will give you a realistic estimate.</p></details>
+      <details><summary>What do I need for AMO-BOC accreditation?</summary><p>The Account Management Office (AMO) of the Bureau of Customs accredits importers and exporters. Requirements are updated from time to time, so we confirm the current list for your type of business, then prepare and process the application for you.</p></details>
+      <details><summary>What happens if my cargo is selected for examination?</summary><p>The Bureau of Customs may ask for a physical inspection of your cargo. Our team coordinates the examination, keeps you updated and follows up on the result so the shipment can move toward release.</p></details>
+      <details><summary>Who pays the duties and taxes?</summary><p>The importer pays, based on the assessed value and the tariff classification of the goods. We confirm the amounts with you before payment so there are no surprises.</p></details>
+      <details><summary>Does my cargo need a permit?</summary><p>Regulated goods such as food, medicines and chemicals may need permits from other government agencies before customs can release them. Tell us what you are shipping and we will advise what applies.</p></details>
+      <details><summary>How do I get a quotation?</summary><p>Fill in the quote form on this page or message us on Viber or WhatsApp. We reply within 24 hours.</p></details>
+    </div>
+  </div>
+</section>
 
-        <section id="about">
-            <div class="about-container">
-                <div class="about-image">
-                    <img src="images/aboutus.webp" alt="About Us">
-                </div>
-                <div class="about-content">
-                    <h2>OUR COMPANY</h2>
-                    <p>OCM CUSTOMS BROKERAGE, OPC is a duly licensed customs brokerage approved by Security Exchange Commission to conduct business.
-                        <br> Our first priority is always to meet or exceed our customer's needs and expectations. We take the initiative to ensure that our customer's logistics plan
-                        work out as intended and we further take initiative to find creative solutions and improvements to all logistical issues.
-                    </p>
-                    <a href="company.html" target="_blank" class="learn-more">Learn more about the company</a>
-                </div>
-            </div>
-        </section>
-        
-        <section id="quote">
-            <h2>REQUEST A QUOTE</h2>
-            <p>Let us know how we can help you with your shipment. Simply enter the following details to request a quotation, and we promise to get back to you within 24 hours.</p>
-            <form action="send_quote.php" method="POST" id="quote-form">
-                <div class="form-row">
-                    <input type="text" name="name" placeholder="Name" required>
-                    <input type="email" name="email" placeholder="Email" required>
-                </div>
-                <div class="form-row">
-                    <input type="number" name="number" placeholder="Phone Number" required>
-                    <input type="text" name="telnum" placeholder="Telephone Number">
-                </div>
-                <div class="form-row">
-                    <input type="text" name="ship_from" placeholder="Ship From" required>
-                    <input type="text" name="ship_to" placeholder="Ship To" required>
-                </div>
-                <div class="form-row">
-                    <input type="number" name="cubic_meter" placeholder="Est. Cubic Meter" required>
-                    <input type="number" name="kilograms" placeholder="Est. Kilograms" required>
-                </div>
-                <div class="form-row">
-                    <input type="number" name="value_usd" placeholder="Est. Value in USD" required>
-                </div>
-                <textarea name="description" placeholder="Specific Description of Items (e.g., Electronics, Clothing, etc.)" rows="4" required></textarea>
-                <button type="submit">Submit</button>
-            </form>
-        </section>    
-        
-        <script>
-            document.getElementById("quote-form").addEventListener("submit", function(e) {
-                e.preventDefault();
-        
-                // Disable the submit button and prevent clicking
-                var submitButton = document.querySelector('button[type="submit"]');
-                submitButton.disabled = true;
-                submitButton.style.pointerEvents = 'none'; // Disable click events
-        
-                // Show a loading notification before submitting the form
-                $.notify("Submitting your request...", "info");
-        
-                // Use the fetch API to submit the form data via POST
-                var formData = new FormData(this);
-        
-                fetch("send_quote.php", {
-                    method: "POST",
-                    body: formData
-                })
-                .then(response => response.text())
-                .then(data => {
-                    // Display a success or error notification based on the response
-                    if (data.includes("Thank you")) {
-                        $.notify(data, "success");
-                        
-                        // Clear the form after successful submission
-                        document.getElementById("quote-form").reset(); // Reset the form fields
-                    } else {
-                        $.notify("Sorry, there was an issue sending your quote request. Please try again.", "error");
-                    }
-                })
-                .catch(error => {
-                    $.notify("There was an error submitting the form.", "error");
-                })
-                .finally(() => {
-                    // Enable the submit button and allow clicks again after the request is completed
-                    submitButton.disabled = false;
-                    submitButton.style.pointerEvents = 'auto'; // Re-enable click events
-                });
-            });
-        </script>
+<section class="gloss" id="glossary">
+  <div class="wrap">
+    <div class="rv"><h2 data-i18n="gl_h">Terms worth knowing</h2></div>
+    <div class="gl rv">
+      <div><b>AWB</b><span>Air waybill</span><p>The transport document for air cargo, issued by the airline or forwarder.</p></div>
+      <div><b>B/L</b><span>Bill of lading</span><p>The transport document for sea cargo, issued by the shipping line. It proves ownership of the goods.</p></div>
+      <div><b>BOC</b><span>Bureau of Customs</span><p>The government agency that assesses duties and taxes and releases imported cargo.</p></div>
+      <div><b>AMO</b><span>Account Management Office</span><p>The BOC office that handles accreditation of importers, exporters and brokers.</p></div>
+      <div><b>Breakbulk</b><span>Non-containerised cargo</span><p>Loose or oversized goods shipped individually rather than inside a container.</p></div>
+      <div><b>Customs declarant</b><span>Declaration preparer</span><p>The person who prepares and files the customs declaration for your shipment.</p></div>
+      <div><b>Commercial invoice</b><span>Seller's bill</span><p>Lists the goods, quantities and prices. Customs uses it to assess duties and taxes.</p></div>
+      <div><b>Demurrage</b><span>Container storage charge</span><p>A fee from the shipping line when a container stays at the port past the free time.</p></div>
+    </div>
+  </div>
+</section>
 
-        <!-- <section id="countries">
-            <h2>OUR GLOBAL PRESENCE</h2>
-            <p>
-            </p>
-        </section> -->
+<section id="team">
+  <div class="wrap">
+    <div class="rv">
+      <h2 data-i18n="team_h">The people behind your clearance</h2>
+      <p class="lead" data-i18n="team_p">A team of brokers, declarants, documentation and liaison officers working on your cargo.</p>
+    </div>
+    <div class="team-grid rv" id="teamgrid"></div>
+  </div>
+</section>
 
-        <!-- <section id="industries">
-            <h2>AREAS OF SERVICE</h2>
-            <p>
-            </p>
-        </section> -->
-        
-        <section id="personnel">
-            <h2>OUR KEY PERSONNEL</h2>
-            <p>Meet the professionals behind our success.</p>
-        
-            <div class="personnel-grid">
-                <div class="personnel-item">
-                    <h3><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> MARIE GRACE O. SO <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></h3>
-                    <p>PRESIDENT <BR>LICENSED CUSTOM BROKER</BR></p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-star"></i><i class="fas fa-star"></i> MENELAO A. CALZADA <i class="fas fa-star"></i><i class="fas fa-star"></i></h3>
-                    <p>TREASURER</p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-star"></i> DANIEL BOUSTROS L. CALZADA <i class="fas fa-star"></i></h3>
-                    <p>CORPORATE SECRETARY</p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-handshake"></i> SHIN ANN RELANO <i class="fas fa-handshake"></i></h3>
-                    <p>CUSTOMS DECLARANT <BR>LICENSED CUSTOM BROKER</BR></p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-handshake"></i> JAYBIE DAGANIO <i class="fas fa-handshake"></i></h3>
-                    <p>SENIOR CUSTOMS DECLARANT</p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-ship"></i> CHARLOTTE MENORIAS <i class="fas fa-ship"></i></h3>
-                    <p>MARKETING OFFICER</p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-file-invoice"></i> ELLA GUELAS <i class="fas fa-file-invoice"></i></h3>
-                    <p>ACCOUNTING OFFICER</BR></p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-file-invoice"></i> CRIZELLE GUERRA <i class="fas fa-file-invoice"></i></h3>
-                    <p>DOCUMENTATION OFFICER</BR></p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-user-tie"></i> ROMEO L. KABILING <i class="fas fa-user-tie"></i></h3>
-                    <p>LIASON OFFICER</p>
-                </div>
-                <div class="personnel-item">
-                    <h3><i class="fas fa-user-tie"></i> MANUEL PADRIAGA JR. <i class="fas fa-user-tie"></i></h3>
-                    <p>LIASON OFFICER</p>
-                </div>
-            </div>
-        </section>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <h2 data-i18n="contact_h">Talk to us</h2>
+      <p class="lead" data-i18n="contact_p">Call, email or visit our office in Parañaque City.</p>
+    </div>
+    <div class="cards rv">
+      <a class="card" href="https://maps.google.com/?q=Olivarez+Condominium+Juanita+De+Leon+St+San+Dionisio+Paranaque" target="_blank" rel="noopener"><div class="ic">📍</div><h3>Office</h3><p>12-14 2/F Bldg 1, Olivarez Condominium, Juanita De Leon St., Brgy. San Dionisio, Parañaque City 1700</p></a>
+      <a class="card" href="mailto:ocmcustomsbrokerage0722@gmail.com"><div class="ic">✉️</div><h3>Email</h3><p>ocmcustomsbrokerage0722@gmail.com</p></a>
+      <a class="card" href="tel:+63284708450"><div class="ic">☎️</div><h3>Telephone</h3><p>(632) 8 470 8450</p></a>
+      <a class="card" href="tel:+639692378264"><div class="ic">📱</div><h3>Mobile</h3><p>+63 969 237 8264</p></a>
+      <a class="card" href="viber://chat?number=%2B639692378264" data-t="Viber click"><div class="ic">💬</div><h3>Viber</h3><p>Message us on Viber</p></a>
+      <a class="card" href="https://wa.me/639692378264" target="_blank" rel="noopener" data-t="WhatsApp click"><div class="ic">🟢</div><h3>WhatsApp</h3><p>Message us on WhatsApp</p></a>
+    </div>
+  <div class="map rv"><iframe title="Map of OCM Customs Brokerage office" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Olivarez+Condominium,+Juanita+De+Leon+St,+San+Dionisio,+Para%C3%B1aque&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
 
-        <section id="contact">
-            <h2>CONTACT US</h2>
-            <div class="contact-container">
-                <div class="contact-info">
-                    <p><strong>Office Address:</strong></p>
-                    <p>12-14 2/F Bldg 1, Olivarez Condominium, Juanita De Leon St., Brgy. San Dionisio, Paranaque City 1700 Philippines</p>
-                    <p><strong>Email:</strong> <a href="mailto:ocmcustomsbrokerage0722@gmail.com">ocmcustomsbrokerage0722@gmail.com</a></p>
-                    <p><strong>Telephone Number:</strong> (632) 8 470 8450</p>
-                    <p><strong>Phone Number:</strong> +63 969 237 8264</p>
-                </div>
-                <div class="contact-map">
-                    <iframe 
-                    src="https://www.google.com/maps/embed/v1/place?q=12-14+2/F+Bldg+1,+Olivarez+Condominium,+Junanita+De+Leon+St.,+Brgy.+San+Dionisio,+Paranaque+City+1700+Philippines&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
-                        style="border:0;" 
-                        allowfullscreen="" loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
-                </div>
-            </div>
-        </section>
-        
-    </main>
-    <footer>
-        <p>&copy; 2022 OCM Customs Brokerage, OPC. All rights reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-</body>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> OCM Customs Brokerage OPC. All rights reserved.</span>
+    <span><a href="advisories.html">Customs advisories</a><a href="company.html">Company profile</a><a href="#top">Back to top</a></span>
+  </div>
+</footer>
+
+<div class="float">
+  <a class="top" id="top-btn" href="#top" aria-label="Back to top">↑</a>
+  <a class="chat vb" href="viber://chat?number=%2B639692378264" data-t="Viber click" aria-label="Chat on Viber">Viber</a>
+  <a class="chat wa" href="https://wa.me/639692378264" target="_blank" rel="noopener" data-t="WhatsApp click" aria-label="Chat on WhatsApp">WhatsApp</a>
+  <a href="tel:+639692378264" data-t="Call click" aria-label="Call OCM Customs Brokerage">📞</a>
+</div>
+
+<div class="toast" id="toast" role="dialog" aria-modal="true" aria-labelledby="tt">
+  <div><h3 id="tt">Almost done</h3><p id="tmsg"></p><button class="btn btn-dark" id="tok">Got it</button></div>
+</div>
 
 <script>
-    document.querySelectorAll('.nav a').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const targetId = this.getAttribute('href');
-        document.querySelector(targetId).scrollIntoView({
-            behavior: 'smooth'
-        });
-    });
+const services=[
+ {t:"Customs clearance, air and sea",d:"Import and export clearance for air and sea cargo, from lodgement to release at the port.",i:"airandsea.jpg"},
+ {t:"Import/export documentation",d:"We prepare, check and process the documents your shipment needs, so errors are caught before they cause delays.",i:"documents.avif"},
+ {t:"AMO-BOC accreditation",d:"We process your accreditation with the Bureau of Customs so you can start importing and exporting.",i:"accreditation.webp"},
+ {t:"Breakbulk releasing",d:"Releasing of breakbulk cargo, handled with the coordination loose and oversized shipments require.",i:"breakbulk.avif"},
+ {t:"Special project cargo",d:"Dedicated handling for project shipments that need a tailored clearance plan.",i:"special.avif"}
+];
+const steps=[
+ ["Documents lodged","We collect and check your invoice, packing list, bill of lading or airway bill, and prepare the customs declaration."],
+ ["Assessment","The declaration is filed and assessed by the Bureau of Customs. We follow up and settle queries quickly."],
+ ["Payment","We confirm duties and taxes with you and process payment so the shipment can proceed."],
+ ["Examination","If your cargo is selected for inspection, our team coordinates it on-site."],
+ ["Release","Once cleared, we arrange release and hand your cargo over for delivery."]
+];
+const team=[
+ ["Marie Grace O. So","President","Licensed customs broker",1],
+ ["Shin Ann Relano","Customs Declarant","Licensed customs broker"],
+ ["Daniel Boustros L. Calzada","Corporate Secretary"],
+ ["Menelao A. Calzada","Treasurer"],
+ ["Crizelle Guerra","Documentation Officer"],
+ ["Romeo L. Kabiling","Liaison Officer"],
+ ["Manuel Padriaga Jr.","Liaison Officer"]
+];
+const $=s=>document.querySelector(s);
+
+// header
+const hdr=$('#hdr'),topb=$('#top-btn');
+addEventListener('scroll',()=>{hdr.classList.toggle('solid',scrollY>40);topb.classList.toggle('show',scrollY>600)},{passive:true});
+const burger=$('#burger'),links=$('#links');
+burger.onclick=()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+links.querySelectorAll('a').forEach(a=>a.onclick=()=>{links.classList.remove('open');burger.setAttribute('aria-expanded',false)});
+$('#yr').textContent=new Date().getFullYear();
+
+// tracker
+const sl=$('#steps'),det=$('#detail'),fill=$('#fill');
+steps.forEach((s,i)=>{const b=document.createElement('button');b.innerHTML=`<span class="dot">${i+1}</span><span>${s[0]}</span>`;b.onclick=()=>{clearInterval(auto);set(i)};sl.appendChild(b)});
+const btns=[...sl.querySelectorAll('button')];
+function set(n){btns.forEach((b,i)=>{b.classList.toggle('done',i<n);b.classList.toggle('on',i===n)});
+ det.innerHTML=`<b>${steps[n][0]}</b>${steps[n][1]}`;
+ fill.style.height=n? (btns[n].offsetTop+btns[n].offsetHeight/2-18)+'px':'0px'}
+set(0);
+let k=0;const auto=setInterval(()=>{k++;if(k>=steps.length){clearInterval(auto);return}set(k)},1500);
+
+// services tabs
+const tabs=$('#tabs'),panels=$('#panels'),sel=$('#svcsel');
+services.forEach((s,i)=>{
+ const t=document.createElement('button');t.className='tab';t.role='tab';t.id='t'+i;t.setAttribute('aria-controls','p'+i);t.setAttribute('aria-selected',i===0);t.textContent=s.t;
+ t.onclick=()=>show(i);t.onkeydown=e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const n=(i+(e.key==='ArrowDown'?1:services.length-1))%services.length;show(n);$('#t'+n).focus()}};
+ tabs.appendChild(t);
+ const p=document.createElement('div');p.className='panel';p.id='p'+i;p.role='tabpanel';p.setAttribute('aria-labelledby','t'+i);p.hidden=i!==0;
+ p.innerHTML=`<div class="img"><img src="images/${s.i}" alt="${s.t}" loading="lazy" onerror="this.style.display='none'"></div><div class="body"><h3>${s.t}</h3><p>${s.d}</p><a class="btn btn-dark" href="#quote" data-svc="${i}">Get a quote for this</a></div>`;
+ panels.appendChild(p);
+ sel.add(new Option(s.t,s.t));
 });
+sel.add(new Option('Not sure yet','Not sure yet'));
+function show(n){track('Service view',{service:services[n].t});services.forEach((_,i)=>{$('#t'+i).setAttribute('aria-selected',i===n);$('#p'+i).hidden=i!==n})}
+panels.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(a)sel.selectedIndex=+a.dataset.svc});
 
-document.addEventListener("DOMContentLoaded", function () {
-    const scrollToTopButton = document.getElementById("scrollToTop");
-    const header = document.querySelector("header");
+// team
+const grid=$('#teamgrid');
+team.forEach(m=>{const ini=m[0].replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean);const d=document.createElement('div');d.className='person'+(m[3]?' lead-p':'');
+ d.innerHTML=`<div class="av">${ini[0][0]}${ini[ini.length-1][0]}</div><h3>${m[0]}</h3><div class="role">${m[1]}</div>${m[2]?`<span class="tag">${m[2]}</span>`:''}`;grid.appendChild(d)});
 
-    // Show or hide button based on scroll position
-    function toggleButtonVisibility() {
-        if (window.scrollY > header.offsetHeight) {
-            scrollToTopButton.classList.add("show"); // Show button when scrolling down
-        } else {
-            scrollToTopButton.classList.remove("show"); // Hide button when at top
-        }
-    }
+const track=(n,p)=>{try{plausible(n,p?{props:p}:undefined)}catch(e){}};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a)track(a.dataset.t)});
+function toast(h,p){$('#tt').textContent=h;$('#tmsg').textContent=p;$('#toast').classList.add('show');$('#tok').focus()}
 
-    // Smooth scroll to top when button is clicked
-    function scrollToTop() {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-    }
+// form: Web3Forms (falls back to email until the access key is added)
+const qf=$('#qf');
+qf.addEventListener('submit',async e=>{e.preventDefault();const f=new FormData(qf),b=qf.querySelector('button[type=submit]'),lab=b.textContent;
+ track('Quote request',{service:f.get('service')});
+ if(f.get('access_key')==='YOUR_WEB3FORMS_ACCESS_KEY'){
+  const body=`Name: ${f.get('name')}\nCompany: ${f.get('company')||'-'}\nEmail: ${f.get('email')}\nPhone: ${f.get('phone')||'-'}\nShipment type: ${f.get('dir')}\nService: ${f.get('service')}\n\nDetails:\n${f.get('details')||'-'}`;
+  location.href=`mailto:ocmcustomsbrokerage0722@gmail.com?subject=${encodeURIComponent('Quote request: '+f.get('dir')+' - '+f.get('service'))}&body=${encodeURIComponent(body)}`;
+  toast('Almost done','Your email app should open with your request ready to send.');return}
+ b.disabled=true;b.textContent='Sending...';
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(f))});
+  if(!(await r.json()).success)throw 0;qf.reset();toast('Request sent','Thank you for contacting OCM Customs Brokerage. We will get back to you within 24 hours.')}
+ catch(x){toast('Could not send','Please try again, or call (632) 8 470 8450 or email ocmcustomsbrokerage0722@gmail.com.')}
+ b.disabled=false;b.textContent=lab});
+$('#tok').onclick=()=>$('#toast').classList.remove('show');
+addEventListener('keydown',e=>{if(e.key==='Escape')$('#toast').classList.remove('show')});
 
-    // Attach click event
-    scrollToTopButton.addEventListener("click", scrollToTop);
+// theme
+const root=document.documentElement;
+function setTheme(t,save){root.dataset.theme=t;$('#themebtn').textContent=t==='dark'?'☀️':'🌙';if(save)try{localStorage.setItem('ocm-theme',t)}catch(e){}}
+setTheme(root.dataset.theme||'light');
+$('#themebtn').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';setTheme(t,1);track('Theme',{mode:t})};
 
-    // Run toggle function on scroll
-    window.addEventListener("scroll", toggleButtonVisibility);
-});
+// language (English / Filipino)
+const tl={nav_services:'Mga Serbisyo',nav_about:'Tungkol sa Amin',nav_docs:'Mga Dokumento',nav_faq:'FAQ',nav_team:'Koponan',nav_contact:'Kontak',req:'Humingi ng quote',
+hero_badge:'Lisensyadong customs brokerage · Lungsod ng Parañaque',hero_h:'Ang iyong kargamento, maayos na na-clear.',
+hero_p:'Kami ang bahala sa mga papeles, sa proseso sa Bureau of Customs, at sa pag-follow up, para dumiretso ang kargamento mo mula pantalan hanggang pintuan mo nang walang sorpresa.',
+hero_cta2:'Tingnan ang mga serbisyo',svc_h:'Ano ang inaasikaso namin para sa iyo',svc_p:'Pumili ng serbisyo para makita kung paano kami makatutulong sa iyong kargamento.',
+about_h:'Brokerong humahanap ng paraan',about_btn:'Basahin ang profile ng kumpanya',about_t0:'Ang Aming Kumpanya',about_t1:'Ang Aming Layunin',about_t2:'Ang Aming mga Pagsisikap',ind_h:'Mga industriyang aming pinaglilingkuran',
+chk_h:'Anong mga dokumento ang kailangan ko?',chk_p:'Piliin ang uri ng iyong kargamento para makuha ang pangkalahatang checklist na maaari mong i-print o i-email sa sarili.',
+quote_h:'Ikuwento ang iyong kargamento',quote_p:'Ibahagi ang ilang detalye at sasagot kami ng quotation sa loob ng 24 oras.',send:'Ipadala ang request',
+faq_h:'Mga madalas itanong',gl_h:'Mga terminong dapat malaman',team_h:'Ang mga taong nasa likod ng iyong clearance',
+team_p:'Koponan ng mga broker, declarant, at documentation at liaison officer na nag-aasikaso sa iyong kargamento.',contact_h:'Kausapin kami',contact_p:'Tumawag, mag-email, o bumisita sa aming opisina sa Lungsod ng Parañaque.'};
+function setLang(l,save){document.documentElement.lang=l==='tl'?'fil':'en';
+ document.querySelectorAll('[data-i18n]').forEach(el=>{if(!el.dataset.en)el.dataset.en=el.textContent;el.textContent=l==='tl'?(tl[el.dataset.i18n]||el.dataset.en):el.dataset.en});
+ $('#langbtn').textContent=l==='tl'?'EN':'TL';$('#langbtn').dataset.l=l;if(save)try{localStorage.setItem('ocm-lang',l)}catch(e){}}
+$('#langbtn').onclick=()=>{const l=$('#langbtn').dataset.l==='tl'?'en':'tl';setLang(l,1);track('Language',{lang:l})};
+try{setLang(localStorage.getItem('ocm-lang')||'en')}catch(e){setLang('en')}
 
-document.addEventListener("DOMContentLoaded", function() {
-    const menuToggle = document.querySelector(".menu-toggle");
-    const nav = document.querySelector(".nav");
-    const toggleIconsBtn = document.querySelector(".menu-toggle-icons");
+// document checklist
+const perm=['Permits or clearances for regulated goods','Issued by the agency that regulates your product, for example FDA for food and medicines. We confirm which apply.'];
+const inv=['Commercial invoice','From the seller, showing the goods, quantities and values.'],pl=['Packing list','Itemised contents with weights and package counts.'],auth=['Authorization for the broker','A letter or SPA that lets us act on your behalf.'],coo=['Certificate of origin (if applicable)','Only if a trade agreement gives you preferential duty, or your buyer requires it.'];
+const D={Import:{base:[inv,pl,['BOC accreditation and TIN','Needed to file an import entry. We can process the accreditation for you.'],auth],Sea:[['Bill of lading (B/L)','Issued by the shipping line.'],['Delivery order','Obtained from the shipping line.']],Air:[['Air waybill (AWB)','Issued by the airline or forwarder.'],['Release documents','From the airline or cargo handler.']],extra:[coo]},
+Export:{base:[inv,pl,['Exporter registration and TIN','SEC or DTI registration, depending on your business.'],auth],Sea:[['Booking confirmation','From the shipping line or forwarder.'],['Draft bill of lading','Checked before the final B/L is issued.']],Air:[['Air waybill (AWB) or booking confirmation','From the airline or forwarder.']],extra:[coo]}};
+const chkout=$('#chkout'),val=n=>document.querySelector(`input[name=${n}]:checked`).value;
+let list=[],cur='';
+function renderChk(){const d=val('cd'),m=val('cm'),c=D[d];list=[...c.base,...c[m],...($('#cperm').checked?[perm]:[]),...c.extra];cur=`${d}, ${m==='Sea'?'sea':'air'} freight`;
+ chkout.innerHTML=`<h3>${cur} checklist</h3><ul class="items">${list.map(x=>`<li><label><input type="checkbox"><span><b>${x[0]}</b><small>${x[1]}</small></span></label></li>`).join('')}</ul><p class="note">This is a general list. Exact requirements depend on your cargo, so we confirm everything with you before filing.</p><div class="cta-row" style="margin-top:16px"><button class="btn btn-dark" id="cprint" type="button">Print</button><button class="btn btn-dark" id="cmail" type="button">Email to myself</button><a class="btn btn-primary" id="cask" href="#quote">Ask us about this shipment</a></div>`}
+document.querySelectorAll('input[name=cd],input[name=cm],#cperm').forEach(i=>i.onchange=()=>{renderChk();track('Checklist',{type:cur})});
+renderChk();
+chkout.addEventListener('click',e=>{const id=e.target.id;
+ if(id==='cprint'){track('Checklist print');print()}
+ if(id==='cmail'){track('Checklist email');location.href=`mailto:?subject=${encodeURIComponent('Document checklist: '+cur)}&body=${encodeURIComponent('Document checklist ('+cur+')\nOCM Customs Brokerage, (632) 8 470 8450\n\n'+list.map(x=>'[ ] '+x[0]+(x[1]?' - '+x[1]:'')).join('\n'))}`}
+ if(id==='cask'){document.querySelector(`input[name=dir][value=${val('cd')}]`).checked=true;const t=qf.elements.details;if(!t.value)t.value='Shipment: '+cur}});
 
-    // Default menu state when opened (Icons Only)
-    nav.classList.add("icons-only");
+// FAQ structured data
+document.head.appendChild(Object.assign(document.createElement('script'),{type:'application/ld+json',text:JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:[...document.querySelectorAll('#faq details')].map(d=>({'@type':'Question',name:d.querySelector('summary').textContent,acceptedAnswer:{'@type':'Answer',text:d.querySelector('p').textContent}}))})}));
 
-    menuToggle.addEventListener("click", function() {
-        nav.classList.toggle("open"); // Show menu
-    });
-
-    toggleIconsBtn.addEventListener("click", function() {
-        if (nav.classList.contains("icons-only")) {
-            nav.classList.remove("icons-only");
-            nav.classList.add("text-only");
-            toggleIconsBtn.textContent = "🔘 Icons";
-        } else {
-            nav.classList.remove("text-only");
-            nav.classList.add("icons-only");
-            toggleIconsBtn.textContent = "🔘 Texts";
-        }
-    });
-});
-
-
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>
-
+</body>
 </html>
