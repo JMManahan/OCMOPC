@@ -9,6 +9,9 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/notify/0.4.2/notify.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <script src="https://kit.fontawesome.com/YOUR_FONT_AWESOME_KIT.js" crossorigin="anonymous"></script>
+<<<<<<< HEAD
+</head>
+=======
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
     <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 <script>
@@ -36,6 +39,7 @@
 
 <div id="toast"></div>
 
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 <body>
     <header>
         <div class="header-container">
@@ -120,7 +124,11 @@
                         <br> Our first priority is always to meet or exceed our customer's needs and expectations. We take the initiative to ensure that our customer's logistics plan
                         work out as intended and we further take initiative to find creative solutions and improvements to all logistical issues.
                     </p>
+<<<<<<< HEAD
+                    <a href="company.html" target="_blank" class="learn-more">Learn more about the company</a>
+=======
                     <!-- <a href="company.html" target="_blank" class="learn-more">Learn more about the company</a> -->
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
                 </div>
             </div>
         </section>
@@ -128,6 +136,74 @@
         <section id="quote">
             <h2>REQUEST A QUOTE</h2>
             <p>Let us know how we can help you with your shipment. Simply enter the following details to request a quotation, and we promise to get back to you within 24 hours.</p>
+<<<<<<< HEAD
+            <form action="send_quote.php" method="POST" id="quote-form">
+                <div class="form-row">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form-row">
+                    <input type="number" name="number" placeholder="Phone Number" required>
+                    <input type="text" name="telnum" placeholder="Telephone Number">
+                </div>
+                <div class="form-row">
+                    <input type="text" name="ship_from" placeholder="Ship From" required>
+                    <input type="text" name="ship_to" placeholder="Ship To" required>
+                </div>
+                <div class="form-row">
+                    <input type="number" name="cubic_meter" placeholder="Est. Cubic Meter" required>
+                    <input type="number" name="kilograms" placeholder="Est. Kilograms" required>
+                </div>
+                <div class="form-row">
+                    <input type="number" name="value_usd" placeholder="Est. Value in USD" required>
+                </div>
+                <textarea name="description" placeholder="Specific Description of Items (e.g., Electronics, Clothing, etc.)" rows="4" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>    
+        
+        <script>
+            document.getElementById("quote-form").addEventListener("submit", function(e) {
+                e.preventDefault();
+        
+                // Disable the submit button and prevent clicking
+                var submitButton = document.querySelector('button[type="submit"]');
+                submitButton.disabled = true;
+                submitButton.style.pointerEvents = 'none'; // Disable click events
+        
+                // Show a loading notification before submitting the form
+                $.notify("Submitting your request...", "info");
+        
+                // Use the fetch API to submit the form data via POST
+                var formData = new FormData(this);
+        
+                fetch("send_quote.php", {
+                    method: "POST",
+                    body: formData
+                })
+                .then(response => response.text())
+                .then(data => {
+                    // Display a success or error notification based on the response
+                    if (data.includes("Thank you")) {
+                        $.notify(data, "success");
+                        
+                        // Clear the form after successful submission
+                        document.getElementById("quote-form").reset(); // Reset the form fields
+                    } else {
+                        $.notify("Sorry, there was an issue sending your quote request. Please try again.", "error");
+                    }
+                })
+                .catch(error => {
+                    $.notify("There was an error submitting the form.", "error");
+                })
+                .finally(() => {
+                    // Enable the submit button and allow clicks again after the request is completed
+                    submitButton.disabled = false;
+                    submitButton.style.pointerEvents = 'auto'; // Re-enable click events
+                });
+            });
+        </script>
+=======
 <form id="quote-form">
     <div class="form-row">
         <input type="text" name="name" placeholder="Name" required>
@@ -174,6 +250,7 @@ this.subject.value = `Quote Request | ${this.name.value} → ${this.ship_from.va
 </script>
 
         </section>    
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 
         <!-- <section id="countries">
             <h2>OUR GLOBAL PRESENCE</h2>
@@ -208,7 +285,11 @@ this.subject.value = `Quote Request | ${this.name.value} → ${this.ship_from.va
                     <h3><i class="fas fa-handshake"></i> SHIN ANN RELANO <i class="fas fa-handshake"></i></h3>
                     <p>CUSTOMS DECLARANT <BR>LICENSED CUSTOM BROKER</BR></p>
                 </div>
+<<<<<<< HEAD
+                <div class="personnel-item">
+=======
                 <!-- <div class="personnel-item">
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
                     <h3><i class="fas fa-handshake"></i> JAYBIE DAGANIO <i class="fas fa-handshake"></i></h3>
                     <p>SENIOR CUSTOMS DECLARANT</p>
                 </div>
@@ -219,7 +300,11 @@ this.subject.value = `Quote Request | ${this.name.value} → ${this.ship_from.va
                 <div class="personnel-item">
                     <h3><i class="fas fa-file-invoice"></i> ELLA GUELAS <i class="fas fa-file-invoice"></i></h3>
                     <p>ACCOUNTING OFFICER</BR></p>
+<<<<<<< HEAD
+                </div>
+=======
                 </div> -->
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
                 <div class="personnel-item">
                     <h3><i class="fas fa-file-invoice"></i> CRIZELLE GUERRA <i class="fas fa-file-invoice"></i></h3>
                     <p>DOCUMENTATION OFFICER</BR></p>
@@ -240,7 +325,11 @@ this.subject.value = `Quote Request | ${this.name.value} → ${this.ship_from.va
             <div class="contact-container">
                 <div class="contact-info">
                     <p><strong>Office Address:</strong></p>
+<<<<<<< HEAD
+                    <p>12-14 2/F Bldg 1, Olivarez Condominium, Juanita De Leon St., Brgy. San Dionisio, Paranaque City 1700 Philippines</p>
+=======
                     <p>8120 UNIT A DR A SANTOS AVE BRGY. SAN DIONISIO MUNICIPALITY CITY OF PARAÑAQUE</p>
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
                     <p><strong>Email:</strong> <a href="mailto:ocmcustomsbrokerage0722@gmail.com">ocmcustomsbrokerage0722@gmail.com</a></p>
                     <p><strong>Telephone Number:</strong> (632) 8 470 8450</p>
                     <p><strong>Phone Number:</strong> +63 969 237 8264</p>
@@ -327,6 +416,8 @@ document.addEventListener("DOMContentLoaded", function() {
 
 </script>
 
+<<<<<<< HEAD
+=======
 <script>
 document.getElementById("quote-form").addEventListener("submit", function(e) {
     e.preventDefault();
@@ -376,4 +467,5 @@ function showToast(message, type) {
 
 
 
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 </html>
