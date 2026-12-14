@@ -225,7 +225,31 @@ footer .wrap>span a{margin-left:14px}
 .ablock h3::after{content:" «";color:var(--sea)}
 .ablock p{color:var(--muted);margin-bottom:14px;max-width:60ch}
 .ablock strong{color:var(--ink)}
-@media(min-width:901px){.about .photo{position:sticky;top:100px}}
+.ablock{border-left:4px solid transparent;padding-left:20px;transition:border-color .3s}
+.ablock.on{border-left-color:var(--signal)}
+.arail{list-style:none;margin-top:34px;display:grid;gap:2px}
+.arail a{display:flex;gap:12px;align-items:center;padding:8px 0;text-decoration:none;color:var(--muted);font-weight:600;transition:color .2s}
+.arail a::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;border:3px solid var(--line);transition:all .25s}
+.arail a:hover{color:var(--ink)}
+.arail a.on{color:var(--ink)}
+.arail a.on::before{background:var(--signal);border-color:var(--signal);transform:scale(1.25)}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.val{background:var(--mist);border-radius:16px;border:2px solid transparent;transition:border-color .3s,transform .3s,box-shadow .3s}
+.val:hover{border-color:var(--sea);transform:translateY(-2px)}
+.val.open{border-color:var(--signal);box-shadow:0 14px 28px -20px rgba(11,37,69,.5)}
+.vb{width:100%;display:flex;align-items:center;gap:10px;padding:16px 18px;background:none;border:0;cursor:pointer;font:600 1rem var(--body);color:var(--ink);text-align:left;border-radius:14px}
+.vb b{margin-right:auto}
+.vb::after{content:"+";font:700 1.4rem var(--display);color:var(--sea);transition:transform .4s}
+.val.open .vb::after{transform:rotate(135deg)}
+.vn{font:800 .85rem var(--display);color:var(--sea)}
+.vp{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s cubic-bezier(.22,.8,.2,1),visibility 0s .45s}
+.val.open .vp{grid-template-rows:1fr;visibility:visible;transition-delay:0s}
+.vp>div{overflow:hidden;min-height:0}
+.vp p{padding:0 18px 18px;margin:0;font-size:.95rem;color:var(--muted);opacity:0;transform:translateY(-8px);transition:opacity .35s,transform .45s}
+.val.open .vp p{opacity:1;transform:none;transition-delay:.1s}
+@media(max-width:560px){.vgrid{grid-template-columns:1fr}}
+@media(max-width:900px){.arail{display:none}}
+@media(min-width:901px){.about .aside{position:sticky;top:96px}}
 @media print{header,footer,.float,.hero,section:not(#checklist),.chk-ctl,.cta-row,.toast{display:none!important}
 :root,:root[data-theme=dark]{--paper:#fff;--ink:#000;--text:#000;--muted:#333;--mist:#fff;--line:#999}
 #checklist{padding:0}.chk{display:block}.rv{opacity:1;transform:none}}
@@ -305,26 +329,45 @@ footer .wrap>span a{margin-left:14px}
 
 <section id="about">
   <div class="wrap about">
+    <div class="aside">
     <div class="photo rv">
       <img src="images/aboutus.webp" alt="OCM Customs Brokerage team at work" loading="lazy" onerror="this.style.visibility='hidden'">
       <div class="stamp">Licensed &amp; SEC registered</div>
     </div>
+      <ul class="arail" aria-label="About sections">
+        <li><a class="on" href="#ab0" data-i18n="about_t0">Our Company</a></li>
+        <li><a href="#ab1" data-i18n="about_t1">Our Aim</a></li>
+        <li><a href="#ab2" data-i18n="about_t2">Our Endeavors</a></li>
+        <li><a href="#ab3" data-i18n="about_t3">Our Core Values</a></li>
+      </ul>
+    </div>
     <div class="rv">
       <h2 data-i18n="about_h">A broker that finds the way through</h2>
-      <div class="ablock">
+      <div class="ablock on" id="ab0">
         <h3 data-i18n="about_t0">Our Company</h3>
         <p><strong>OCM Customs Brokerage, OPC</strong> is a duly licensed customs brokerage approved by the Securities and Exchange Commission to conduct business.</p>
         <p>Our first priority is always to meet or exceed our customers’ needs and expectations. We take the initiative to ensure that our customers’ logistics plan works out as intended, and we further take initiative to find creative solutions and improvements to all logistical issues.</p>
       </div>
-      <div class="ablock">
+      <div class="ablock" id="ab1">
         <h3 data-i18n="about_t1">Our Aim</h3>
         <p>Our aim is to provide the best services and become the most preferred clearing, forwarding and transport contractor in order to achieve our set goals.</p>
         <p>We look forward to having collaborations and international trading through strategic alliances with business partners.</p>
       </div>
-      <div class="ablock">
+      <div class="ablock" id="ab2">
         <h3 data-i18n="about_t2">Our Endeavors</h3>
         <p>Delivery of your consignments is our priority. We ensure that your shipment is routed to its final destination efficiently and cost effectively, backed by a core team of professionals who are specialists in clearing, forwarding and shipping services.</p>
         <p>We ensure that your goods reach their destination with utmost care and safety.</p>
+      </div>
+      <div class="ablock" id="ab3">
+        <h3 data-i18n="about_t3">Our Core Values</h3>
+        <div class="vgrid">
+          <div class="val"><button type="button" class="vb" aria-expanded="false" aria-controls="v1"><span class="vn">01</span><b>Customer First</b></button><div class="vp" id="v1" role="region" aria-label="Customer First"><div><p>Meeting or exceeding your needs and expectations always comes first.</p></div></div></div>
+          <div class="val"><button type="button" class="vb" aria-expanded="false" aria-controls="v2"><span class="vn">02</span><b>Initiative</b></button><div class="vp" id="v2" role="region" aria-label="Initiative"><div><p>We act early so your logistics plan works out as intended.</p></div></div></div>
+          <div class="val"><button type="button" class="vb" aria-expanded="false" aria-controls="v3"><span class="vn">03</span><b>Expertise</b></button><div class="vp" id="v3" role="region" aria-label="Expertise"><div><p>A core team of professionals who specialize in clearing, forwarding and shipping.</p></div></div></div>
+          <div class="val"><button type="button" class="vb" aria-expanded="false" aria-controls="v4"><span class="vn">04</span><b>Efficiency</b></button><div class="vp" id="v4" role="region" aria-label="Efficiency"><div><p>Your shipment is routed to its final destination efficiently and cost effectively.</p></div></div></div>
+          <div class="val"><button type="button" class="vb" aria-expanded="false" aria-controls="v5"><span class="vn">05</span><b>Care and Safety</b></button><div class="vp" id="v5" role="region" aria-label="Care and Safety"><div><p>We make sure your goods reach their destination with utmost care and safety.</p></div></div></div>
+          <div class="val"><button type="button" class="vb" aria-expanded="false" aria-controls="v6"><span class="vn">06</span><b>Partnership</b></button><div class="vp" id="v6" role="region" aria-label="Partnership"><div><p>We build collaborations and strategic alliances with our business partners.</p></div></div></div>
+        </div>
       </div>
     </div>
   </div>
@@ -554,6 +597,12 @@ qf.addEventListener('submit',async e=>{e.preventDefault();const f=new FormData(q
 $('#tok').onclick=()=>$('#toast').classList.remove('show');
 addEventListener('keydown',e=>{if(e.key==='Escape')$('#toast').classList.remove('show')});
 
+// about: scroll-spy and core values
+const rail=[...document.querySelectorAll('.arail a')],blocks=[...document.querySelectorAll('.ablock')];
+const spy=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){blocks.forEach(b=>b.classList.toggle('on',b===x.target));rail.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});
+blocks.forEach(b=>spy.observe(b));
+document.querySelectorAll('.val').forEach(v=>{const b=v.querySelector('.vb');b.onclick=()=>{const open=!v.classList.contains('open');document.querySelectorAll('.val.open').forEach(x=>{x.classList.remove('open');x.querySelector('.vb').setAttribute('aria-expanded','false')});if(open){v.classList.add('open');b.setAttribute('aria-expanded','true');track('Core value',{value:b.querySelector('b').textContent})}}});
+
 // theme
 const root=document.documentElement;
 function setTheme(t,save){root.dataset.theme=t;$('#themebtn').textContent=t==='dark'?'☀️':'🌙';if(save)try{localStorage.setItem('ocm-theme',t)}catch(e){}}
@@ -565,7 +614,7 @@ const tl={nav_services:'Mga Serbisyo',nav_about:'Tungkol sa Amin',nav_docs:'Mga 
 hero_badge:'Lisensyadong customs brokerage · Lungsod ng Parañaque',hero_h:'Ang iyong kargamento, maayos na na-clear.',
 hero_p:'Kami ang bahala sa mga papeles, sa proseso sa Bureau of Customs, at sa pag-follow up, para dumiretso ang kargamento mo mula pantalan hanggang pintuan mo nang walang sorpresa.',
 hero_cta2:'Tingnan ang mga serbisyo',svc_h:'Ano ang inaasikaso namin para sa iyo',svc_p:'Pumili ng serbisyo para makita kung paano kami makatutulong sa iyong kargamento.',
-about_h:'Brokerong humahanap ng paraan',about_btn:'Basahin ang profile ng kumpanya',about_t0:'Ang Aming Kumpanya',about_t1:'Ang Aming Layunin',about_t2:'Ang Aming mga Pagsisikap',ind_h:'Mga industriyang aming pinaglilingkuran',
+about_h:'Brokerong humahanap ng paraan',about_btn:'Basahin ang profile ng kumpanya',about_t0:'Ang Aming Kumpanya',about_t1:'Ang Aming Layunin',about_t2:'Ang Aming mga Pagsisikap',about_t3:'Ang Aming Pangunahing Pagpapahalaga',ind_h:'Mga industriyang aming pinaglilingkuran',
 chk_h:'Anong mga dokumento ang kailangan ko?',chk_p:'Piliin ang uri ng iyong kargamento para makuha ang pangkalahatang checklist na maaari mong i-print o i-email sa sarili.',
 quote_h:'Ikuwento ang iyong kargamento',quote_p:'Ibahagi ang ilang detalye at sasagot kami ng quotation sa loob ng 24 oras.',send:'Ipadala ang request',
 faq_h:'Mga madalas itanong',gl_h:'Mga terminong dapat malaman',team_h:'Ang mga taong nasa likod ng iyong clearance',
