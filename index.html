@@ -112,7 +112,11 @@ header.solid .burger{color:var(--ink)}
 .panel[hidden]{display:none}
 
 /* about */
+<<<<<<< HEAD
 .about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+=======
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 .about .photo{position:relative}
 .about .photo img{border-radius:22px;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--mist)}
 .stamp{position:absolute;right:-18px;bottom:-22px;background:var(--stamp);color:#fff;padding:14px 20px;border-radius:12px;font:700 1rem var(--display);transform:rotate(-4deg);border:3px double rgba(255,255,255,.7);box-shadow:0 12px 24px -10px rgba(210,54,43,.6)}
@@ -220,12 +224,15 @@ details p{padding:0 22px 20px;color:var(--muted);max-width:68ch}
 .float .vb{background:#7360F2}
 .float .wa{background:#1FA855}
 footer .wrap>span a{margin-left:14px}
+<<<<<<< HEAD
 .ablock{margin-top:30px}
 .ablock h3{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;text-transform:uppercase;margin-bottom:12px}
 .ablock h3::after{content:" «";color:var(--sea)}
 .ablock p{color:var(--muted);margin-bottom:14px;max-width:60ch}
 .ablock strong{color:var(--ink)}
 @media(min-width:901px){.about .photo{position:sticky;top:100px}}
+=======
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 @media print{header,footer,.float,.hero,section:not(#checklist),.chk-ctl,.cta-row,.toast{display:none!important}
 :root,:root[data-theme=dark]{--paper:#fff;--ink:#000;--text:#000;--muted:#333;--mist:#fff;--line:#999}
 #checklist{padding:0}.chk{display:block}.rv{opacity:1;transform:none}}
@@ -311,6 +318,7 @@ footer .wrap>span a{margin-left:14px}
     </div>
     <div class="rv">
       <h2 data-i18n="about_h">A broker that finds the way through</h2>
+<<<<<<< HEAD
       <div class="ablock">
         <h3 data-i18n="about_t0">Our Company</h3>
         <p><strong>OCM Customs Brokerage, OPC</strong> is a duly licensed customs brokerage approved by the Securities and Exchange Commission to conduct business.</p>
@@ -326,6 +334,15 @@ footer .wrap>span a{margin-left:14px}
         <p>Delivery of your consignments is our priority. We ensure that your shipment is routed to its final destination efficiently and cost effectively, backed by a core team of professionals who are specialists in clearing, forwarding and shipping services.</p>
         <p>We ensure that your goods reach their destination with utmost care and safety.</p>
       </div>
+=======
+      <p class="lead">OCM Customs Brokerage OPC is a duly licensed customs brokerage approved by the Securities and Exchange Commission. Meeting or exceeding what our clients expect always comes first.</p>
+      <ul class="checks">
+        <li>We make sure your logistics plan works out as intended.</li>
+        <li>We look for creative solutions to logistical issues, and we raise them early.</li>
+        <li>Licensed customs brokers lead every clearance.</li>
+      </ul>
+      <!-- <p style="margin-top:28px"><a class="btn btn-dark" href="company.html" data-i18n="about_btn">Read our company profile</a></p> -->
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
     </div>
   </div>
 </section>
@@ -365,7 +382,11 @@ footer .wrap>span a{margin-left:14px}
       </ul>
     </div>
     <form id="qf" class="rv">
+<<<<<<< HEAD
       <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+=======
+      <input type="hidden" name="access_key" value="e9e1976e-784c-4dcb-ad22-f7d53b07f256">
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
       <input type="hidden" name="subject" value="New quote request from the website">
       <input type="hidden" name="from_name" value="OCM Website">
       <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
@@ -542,7 +563,11 @@ function toast(h,p){$('#tt').textContent=h;$('#tmsg').textContent=p;$('#toast').
 const qf=$('#qf');
 qf.addEventListener('submit',async e=>{e.preventDefault();const f=new FormData(qf),b=qf.querySelector('button[type=submit]'),lab=b.textContent;
  track('Quote request',{service:f.get('service')});
+<<<<<<< HEAD
  if(f.get('access_key')==='YOUR_WEB3FORMS_ACCESS_KEY'){
+=======
+ if(!f.get('access_key')||f.get('access_key').startsWith('YOUR_')){
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
   const body=`Name: ${f.get('name')}\nCompany: ${f.get('company')||'-'}\nEmail: ${f.get('email')}\nPhone: ${f.get('phone')||'-'}\nShipment type: ${f.get('dir')}\nService: ${f.get('service')}\n\nDetails:\n${f.get('details')||'-'}`;
   location.href=`mailto:ocmcustomsbrokerage0722@gmail.com?subject=${encodeURIComponent('Quote request: '+f.get('dir')+' - '+f.get('service'))}&body=${encodeURIComponent(body)}`;
   toast('Almost done','Your email app should open with your request ready to send.');return}
@@ -565,7 +590,11 @@ const tl={nav_services:'Mga Serbisyo',nav_about:'Tungkol sa Amin',nav_docs:'Mga 
 hero_badge:'Lisensyadong customs brokerage · Lungsod ng Parañaque',hero_h:'Ang iyong kargamento, maayos na na-clear.',
 hero_p:'Kami ang bahala sa mga papeles, sa proseso sa Bureau of Customs, at sa pag-follow up, para dumiretso ang kargamento mo mula pantalan hanggang pintuan mo nang walang sorpresa.',
 hero_cta2:'Tingnan ang mga serbisyo',svc_h:'Ano ang inaasikaso namin para sa iyo',svc_p:'Pumili ng serbisyo para makita kung paano kami makatutulong sa iyong kargamento.',
+<<<<<<< HEAD
 about_h:'Brokerong humahanap ng paraan',about_btn:'Basahin ang profile ng kumpanya',about_t0:'Ang Aming Kumpanya',about_t1:'Ang Aming Layunin',about_t2:'Ang Aming mga Pagsisikap',ind_h:'Mga industriyang aming pinaglilingkuran',
+=======
+about_h:'Brokerong humahanap ng paraan',about_btn:'Basahin ang profile ng kumpanya',ind_h:'Mga industriyang aming pinaglilingkuran',
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 chk_h:'Anong mga dokumento ang kailangan ko?',chk_p:'Piliin ang uri ng iyong kargamento para makuha ang pangkalahatang checklist na maaari mong i-print o i-email sa sarili.',
 quote_h:'Ikuwento ang iyong kargamento',quote_p:'Ibahagi ang ilang detalye at sasagot kami ng quotation sa loob ng 24 oras.',send:'Ipadala ang request',
 faq_h:'Mga madalas itanong',gl_h:'Mga terminong dapat malaman',team_h:'Ang mga taong nasa likod ng iyong clearance',

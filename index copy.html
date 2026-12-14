@@ -9,7 +9,37 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/notify/0.4.2/notify.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <script src="https://kit.fontawesome.com/YOUR_FONT_AWESOME_KIT.js" crossorigin="anonymous"></script>
+<<<<<<< HEAD
 </head>
+=======
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+    emailjs.init("97tFvmK9w5gPTX9UX"); // <-- replace
+})();
+</script>
+
+</head>
+
+<!-- Loading Spinner -->
+<div id="loadingSpinner" class="spinner-overlay">
+    <div class="spinner"></div>
+</div>
+
+<!-- Success Modal -->
+<div id="successModal" class="modal">
+    <div class="modal-content">
+        <h3>✅ Request Sent!</h3>
+        <p>Thank you for contacting OCM Customs Brokerage.<br>
+        We will get back to you within 24 hours.</p>
+        <button onclick="closeModal()">OK</button>
+    </div>
+</div>
+
+<div id="toast"></div>
+
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 <body>
     <header>
         <div class="header-container">
@@ -94,7 +124,11 @@
                         <br> Our first priority is always to meet or exceed our customer's needs and expectations. We take the initiative to ensure that our customer's logistics plan
                         work out as intended and we further take initiative to find creative solutions and improvements to all logistical issues.
                     </p>
+<<<<<<< HEAD
                     <a href="company.html" target="_blank" class="learn-more">Learn more about the company</a>
+=======
+                    <!-- <a href="company.html" target="_blank" class="learn-more">Learn more about the company</a> -->
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
                 </div>
             </div>
         </section>
@@ -102,6 +136,7 @@
         <section id="quote">
             <h2>REQUEST A QUOTE</h2>
             <p>Let us know how we can help you with your shipment. Simply enter the following details to request a quotation, and we promise to get back to you within 24 hours.</p>
+<<<<<<< HEAD
             <form action="send_quote.php" method="POST" id="quote-form">
                 <div class="form-row">
                     <input type="text" name="name" placeholder="Name" required>
@@ -168,6 +203,54 @@
                 });
             });
         </script>
+=======
+<form id="quote-form">
+    <div class="form-row">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+    </div>
+
+    <div class="form-row">
+        <input type="text" name="number" placeholder="Phone Number" required>
+        <input type="text" name="telnum" placeholder="Telephone Number">
+    </div>
+
+    <div class="form-row">
+        <input type="text" name="ship_from" placeholder="Ship From" required>
+        <input type="text" name="ship_to" placeholder="Ship To" required>
+    </div>
+
+    <div class="form-row">
+        <input type="number" name="cubic_meter" placeholder="Est. Cubic Meter" required>
+        <input type="number" name="kilograms" placeholder="Est. Kilograms" required>
+    </div>
+
+    <div class="form-row">
+        <input type="number" name="value_usd" placeholder="Est. Value in USD" required>
+    </div>
+
+    <textarea name="description" placeholder="Specific Description of Items" rows="4" required></textarea>
+
+    <div class="g-recaptcha" data-sitekey="6Lf9ajMsAAAAAPCFRx_yAaMmE2irxn_WBc9K3_bj"></div>
+    <input type="hidden" name="subject">
+    <button type="submit" id="submitBtn">Submit</button>
+</form>
+
+<script>
+    const recaptchaResponse = grecaptcha.getResponse();
+if (!recaptchaResponse) {
+    showToast("Please verify that you are not a robot.", "error");
+    spinner.style.display = "none";
+    btn.disabled = false;
+    return;
+}
+
+this.subject.value = `Quote Request | ${this.name.value} → ${this.ship_from.value} to ${this.ship_to.value}`;
+
+</script>
+
+        </section>    
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 
         <!-- <section id="countries">
             <h2>OUR GLOBAL PRESENCE</h2>
@@ -202,7 +285,11 @@
                     <h3><i class="fas fa-handshake"></i> SHIN ANN RELANO <i class="fas fa-handshake"></i></h3>
                     <p>CUSTOMS DECLARANT <BR>LICENSED CUSTOM BROKER</BR></p>
                 </div>
+<<<<<<< HEAD
                 <div class="personnel-item">
+=======
+                <!-- <div class="personnel-item">
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
                     <h3><i class="fas fa-handshake"></i> JAYBIE DAGANIO <i class="fas fa-handshake"></i></h3>
                     <p>SENIOR CUSTOMS DECLARANT</p>
                 </div>
@@ -213,7 +300,11 @@
                 <div class="personnel-item">
                     <h3><i class="fas fa-file-invoice"></i> ELLA GUELAS <i class="fas fa-file-invoice"></i></h3>
                     <p>ACCOUNTING OFFICER</BR></p>
+<<<<<<< HEAD
                 </div>
+=======
+                </div> -->
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
                 <div class="personnel-item">
                     <h3><i class="fas fa-file-invoice"></i> CRIZELLE GUERRA <i class="fas fa-file-invoice"></i></h3>
                     <p>DOCUMENTATION OFFICER</BR></p>
@@ -234,7 +325,11 @@
             <div class="contact-container">
                 <div class="contact-info">
                     <p><strong>Office Address:</strong></p>
+<<<<<<< HEAD
                     <p>12-14 2/F Bldg 1, Olivarez Condominium, Juanita De Leon St., Brgy. San Dionisio, Paranaque City 1700 Philippines</p>
+=======
+                    <p>8120 UNIT A DR A SANTOS AVE BRGY. SAN DIONISIO MUNICIPALITY CITY OF PARAÑAQUE</p>
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
                     <p><strong>Email:</strong> <a href="mailto:ocmcustomsbrokerage0722@gmail.com">ocmcustomsbrokerage0722@gmail.com</a></p>
                     <p><strong>Telephone Number:</strong> (632) 8 470 8450</p>
                     <p><strong>Phone Number:</strong> +63 969 237 8264</p>
@@ -321,4 +416,56 @@ document.addEventListener("DOMContentLoaded", function() {
 
 </script>
 
+<<<<<<< HEAD
+=======
+<script>
+document.getElementById("quote-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const spinner = document.getElementById("loadingSpinner");
+    const modal = document.getElementById("successModal");
+    const btn = document.getElementById("submitBtn");
+
+    spinner.style.display = "flex";
+    btn.disabled = true;
+
+function closeModal() {
+    document.getElementById("successModal").style.display = "none";
+}
+
+Promise.all([
+    emailjs.sendForm("service_d7gl37n", "template_6rijfh5", this),
+    emailjs.sendForm("service_d7gl37n", "template_6fdpb6r", this)
+])
+.then(() => {
+    spinner.style.display = "none";
+    showToast("Quote request sent successfully!", "success");
+    this.reset();
+    grecaptcha.reset();
+    btn.disabled = false;
+})
+.catch(() => {
+    spinner.style.display = "none";
+    showToast("Failed to send request. Try again.", "error");
+    btn.disabled = false;
+});
+
+function showToast(message, type) {
+    const toast = document.getElementById("toast");
+    toast.textContent = message;
+    toast.className = `show ${type}`;
+
+    setTimeout(() => {
+        toast.className = toast.className.replace("show", "");
+    }, 4000);
+}
+});
+
+
+
+</script>
+
+
+
+>>>>>>> 2523950a5b4205feac7f138325038cf397550f50
 </html>
